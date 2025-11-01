@@ -1,0 +1,1 @@
+This is the documenntation for the Hoeks (.hoeks) scripting language. 
